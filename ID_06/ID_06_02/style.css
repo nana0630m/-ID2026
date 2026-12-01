@@ -1,0 +1,28 @@
+body{
+    margin:0px;
+}
+header{
+    background-color:blue;
+    height:100px;
+}
+main{
+    background-color:green;
+    height:100vh;
+}
+
+footer{
+    background-color:tomato;
+    height:50px;
+}
+
+nav{
+    text-align:right;
+}
+li{
+    list-style:none;
+    display:inline;
+    margin-right:20px;
+}
+.copyright{
+    text-align:center;
+}

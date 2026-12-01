@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Grid Layout</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-rows: 100px 50px;
+            grid-template-columns: 150px 1fr;
+            grid-template-areas:
+             "areaA areaB"
+             "areaA areaC";
+        }
+        .item{color: white;}
+        .itemA{
+               background-color: red;
+               grid-area: areaA;
+            }
+        .itemB{
+               background-color: green;
+               grid-area: areaB;
+            }
+        .itemC{
+                background-color: blue;
+                grid-area: areaC;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item-header">タイトル</div>
+        <div class="item-nav">ナビ </div>
+        <div class="item-main">メイン</div>
+        <div class="item-ad">広告</div>
+        <div class="item-side">サイド</div>
+        <div class="item-footer">フッター</div>
+    </div>  
+</body>
+</html>

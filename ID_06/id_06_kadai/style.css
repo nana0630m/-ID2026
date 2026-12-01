@@ -1,0 +1,30 @@
+body{
+    margin:0px;
+}
+header{
+    margin:0px;
+    height:100px;
+}
+main{
+    height:100vh;
+}
+
+footer{
+    border: none;
+    height:50px;
+}
+
+nav{
+    border: none;
+    text-align:right;
+}
+li{
+    list-style:none;
+    display:inline;
+    margin-right:20px;
+}
+.copyright{
+    text-align:center;
+}
+
+
